@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="#F5F6FA">
+<LinearLayout
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:orientation="vertical" android:padding="24dp">
+
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="PaySound" android:textSize="30sp" android:textStyle="bold"
+        android:textColor="#1A1B2E" android:layout_marginTop="24dp"/>
+
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="Google Pay-ൽ പണം വരുമ്പോൾ ഉറക്കെ പറയും"
+        android:textSize="15sp" android:textColor="#6B6D7E" android:layout_marginTop="4dp"/>
+
+    <TextView android:id="@+id/status" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="28dp" android:padding="16dp" android:textSize="16sp"
+        android:textStyle="bold" android:gravity="center"/>
+
+    <Button android:id="@+id/btnAccess" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="16dp" android:text="1. Notification access ഓൺ ചെയ്യുക"/>
+
+    <Switch android:id="@+id/swEnabled" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="20dp" android:text="ശബ്ദം ഓൺ" android:textSize="16sp"/>
+
+    <Switch android:id="@+id/swMalayalam" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="12dp" android:text="മലയാളത്തിൽ പറയുക (ഓഫ് = English)" android:textSize="16sp"/>
+
+    <Switch android:id="@+id/swOthers" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="12dp" android:text="PhonePe, Paytm കൂടി കേൾക്കുക" android:textSize="16sp"/>
+
+    <Switch android:id="@+id/swBank" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="12dp" android:text="ബാങ്ക് SMS (credited) കേൾക്കുക" android:textSize="16sp"/>
+
+    <Button android:id="@+id/btnTest" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="24dp" android:text="ടെസ്റ്റ് ചെയ്യുക (₹500)"/>
+
+    <Button android:id="@+id/btnBattery" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="8dp" android:text="2. Battery restriction ഒഴിവാക്കുക"/>
+
+    <TextView android:id="@+id/lastHeard" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="24dp" android:textSize="13sp" android:textColor="#6B6D7E"/>
+</LinearLayout>
+</ScrollView>
